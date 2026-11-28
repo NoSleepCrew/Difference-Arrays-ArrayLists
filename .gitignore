@@ -1,0 +1,10 @@
+*.class
+.idea/
+*.iml
+out/
+bin/
+.target/
+.nbproject/
+nbbuild/
+dist/
+build/
